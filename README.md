@@ -62,11 +62,14 @@ La información del negocio que usa la IA está en `kb/*.md`. Lo marcado `[PENDI
 ```
 src/
   bot/        motor, menús, formularios, IA y herramientas
-  datos/      oro, tienda y divisas
-  whatsapp/   adaptador Cloud API y tipos internos
+  datos/      oro y tienda (divisas queda sin uso)
+  whatsapp/   adaptadores Cloud API (demo) y YCloud (producción), tipos internos
   almacen/    memoria y Postgres
   precios/    validador de la tarifa de oro
+  servidor.ts webhook (Hono)
+  simulador.ts, reporte.ts  chat por consola y reporte del mes
 kb/           base de conocimiento
+docs/         guías de demo, producción y flujo de trabajo
 test/
 ```
 
