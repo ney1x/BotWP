@@ -4,6 +4,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-30
+
+Seguimiento en la ventana de 24 h, fotos al asesor, CRM mínimo y ajustes a las políticas de Meta.
+
 ### Fixed
 - Si el aviso a `ASESOR_WHATSAPP` falla (por ejemplo, YCloud lo rechaza), el bot ya no le promete un asesor al cliente: le ofrece *Reintentar* y el teléfono de Kendall. El siguiente pedido reenvía la misma ficha en vez de responder «Ya avisé». Antes de rendirse, el envío se reintenta una vez.
 - «Déjame lo pienso» a mitad de un formulario ya no se guarda como respuesta (por ejemplo, como nombre de la pieza).
