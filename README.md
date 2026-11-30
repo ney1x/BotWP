@@ -4,7 +4,7 @@ Bot de WhatsApp para Franky's Efectivo (Miami). Proyecto personal documentado pa
 
 ## Estado
 
-🚧 MVP para demo. Ver [CHANGELOG](CHANGELOG.md) para el historial de cambios.
+Versión 0.2.0, lista para producción con YCloud: menús, formularios, IA, paso a asesor, seguimiento y reporte mensual. Falta conectar el número del negocio. Ver [CHANGELOG](CHANGELOG.md) para el historial de cambios.
 
 ## Qué hace
 
@@ -73,7 +73,3 @@ test/
 ## Flujo de trabajo
 
 Ramas, convención de commits y proceso de PR: [docs/WORKFLOW.md](docs/WORKFLOW.md).
-
-## Licencia
-
-_Por definir._
